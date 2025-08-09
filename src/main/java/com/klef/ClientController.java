@@ -13,5 +13,9 @@ public class ClientController {
 			public String test() {
 				return "Deploy spring boot using jenkins";
 			}
+		@GetMapping("/demo")
+		public String demo() {
+			return "Deploy spring boot using jenkins";
+		}
 		}
 
