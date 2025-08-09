@@ -9,9 +9,9 @@ public class ClientController {
 		public String home() {
 			return "CI/CD and cloud DevOps";
 		}
-		@GetMapping("/demo")
-			public String demo() {
-				return "Jenkins Demo";
+		@GetMapping("/test")
+			public String test() {
+				return "Deploy spring boot using jenkins";
 			}
 		}
 
